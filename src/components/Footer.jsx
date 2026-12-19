@@ -61,7 +61,7 @@ function Footer() {
             {t("footer_emergency")}
           </a>
 
-          <a href="mailto:support@bdbloodhub.com">
+          <a href="mailto:admin@bdbloodhub.com">
             {t("footer_contact_us")}
           </a>
         </div>
@@ -74,7 +74,7 @@ function Footer() {
           <p>📍 {t("footer_country")}</p>
 
           <p>
-            📧 support@bdbloodhub.com
+            📧 admin@bdbloodhub.com
           </p>
 
           <p>
