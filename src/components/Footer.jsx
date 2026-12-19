@@ -1,5 +1,23 @@
 import { t } from "../i18n";
 
+// এই একটা লাইনেই মেইল বদলালে সব জায়গায় বদলে যাবে
+const EMAIL = "admin@bdbloodhub.com";
+
+const handleEmailClick = (e) => {
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  // পিসিতে হলে ব্রাউজারে Gmail খুলবে
+  if (!isMobile) {
+    e.preventDefault();
+    window.open(
+      `https://mail.google.com/mail/?view=cm&to=${EMAIL}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  }
+  // ফোনে হলে mailto: নিজেই মেইল অ্যাপ খুলবে
+};
+
 function Footer() {
   return (
     <footer className="footer">
@@ -61,7 +79,7 @@ function Footer() {
             {t("footer_emergency")}
           </a>
 
-          <a href="mailto:admin@bdbloodhub.com">
+          <a href={`mailto:${EMAIL}`} onClick={handleEmailClick}>
             {t("footer_contact_us")}
           </a>
         </div>
@@ -73,13 +91,12 @@ function Footer() {
 
           <p>📍 {t("footer_country")}</p>
 
-          <a
-  href="https://mail.google.com/mail/?view=cm&to=admin@bdbloodhub.com@gmail.com"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  {t("footer_contact_us")}
-</a>
+          <p>
+            📧{" "}
+            <a href={`mailto:${EMAIL}`} onClick={handleEmailClick}>
+              {EMAIL}
+            </a>
+          </p>
 
           <p>
             📞 +880 1XXX-XXXXXX
