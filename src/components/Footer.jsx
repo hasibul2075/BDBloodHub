@@ -73,9 +73,13 @@ function Footer() {
 
           <p>📍 {t("footer_country")}</p>
 
-          <p>
-            📧 admin@bdbloodhub.com
-          </p>
+          <a
+  href="https://mail.google.com/mail/?view=cm&to=admin@bdbloodhub.com@gmail.com"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  {t("footer_contact_us")}
+</a>
 
           <p>
             📞 +880 1XXX-XXXXXX
