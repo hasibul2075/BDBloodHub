@@ -39,7 +39,7 @@ export const translations = {
     footer_find_blood: "Find Blood",
     footer_emergency: "Emergency Request",
     footer_contact_us: "Contact Us",
-    footer_contact: "Contact",
+    footer_contact: "Get in Touch",
     footer_country: "Bangladesh",
     footer_rights: "© 2026 BD Blood Hub. All rights reserved.",
 
@@ -416,7 +416,7 @@ export const translations = {
     footer_find_blood: "রক্ত খুঁজুন",
     footer_emergency: "জরুরি অনুরোধ",
     footer_contact_us: "যোগাযোগ করুন",
-    footer_contact: "যোগাযোগ",
+    footer_contact: "যোগাযোগ করুন",
     footer_country: "বাংলাদেশ",
     footer_rights: "© ২০২৬ বিডি ব্লাড হাব। সর্বস্বত্ব সংরক্ষিত।",
 
