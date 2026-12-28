@@ -239,11 +239,8 @@ app.get("/api/donors/search", async (req, res) => {
       });
     }
 
-    // Remove the phone number before sending unless the visitor is logged in.
-    // (Email, user_id and last donation date are never sent here.)
-    const donors = data.map(({ phone, ...rest }) =>
-      loggedInUser ? { ...rest, phone } : rest
-    );
+    // Phone numbers are shown to everyone, logged in or not
+    const donors = data;
 
     res.json({
       success: true,
